@@ -34,7 +34,7 @@ def home_page():
 
     st.subheader("Profile Snapshot")
     profile = {
-        "Alias": "Alex Rivera",
+        "Alias": "Nick",
         "Focus": "Business & Information Systems",
         "Current Course": "CIS 211",
     }
