@@ -12,7 +12,7 @@ def home_page():
 
     # 60-100 word introduction
     st.write(
-        "Welcome to my CIS 211 Learning Portfolio. I am Alex Rivera, a business and "
+        "Welcome to my CIS 211 Learning Portfolio. I am Nicholas Woods, a business and "
         "information systems student exploring how Python and Streamlit can turn simple "
         "calculations into clear, interactive web tools. Throughout this course, I have "
         "practiced breaking problems into small functions, working with dictionaries and "
