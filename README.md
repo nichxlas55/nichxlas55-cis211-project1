@@ -31,7 +31,7 @@ I made this app for my CIS 211 Project #1. It is a simple learning portfolio bui
 - **Event Planner:** A budget calculator for a fake campus event. You can pick how many people are coming, the food package, the room, and your budget. It shows the math right away and lets you hide or show the bar chart.
 
 ## Live App URL
-
+https://nichxlas55-cis211-project1-egkuqpvkr8dadvyyykkvf5.streamlit.app/
 ## How to Run It
 1. Install the requirements:
    ```sh
