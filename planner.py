@@ -14,10 +14,56 @@ def calculate_event_cost(attendees, package, room):
     """
     # TODO 1: Look up the unit price and room fee, calculate all four amounts,
     # and RETURN a dictionary. Do not print or display values in this function.
-    pass
+    REFRESHMENT_PRICES = {"Basic": 2.00, "Standard": 3.50, "Premium": 5.00}
+ROOM_FEES = {"Campus room": 0.00, "Community room": 40.00}
+
+
+def calculate_event_cost(attendees, package, room):
+    """Return a dictionary with subtotal, discount, room_fee, and total."""
+    unit_price = REFRESHMENT_PRICES[package]
+    room_fee = ROOM_FEES[room]
+
+    subtotal = round(attendees * unit_price, 2)
+    discount = round(subtotal * 0.10, 2) if attendees >= 50 else 0.00
+    total = round(subtotal - discount + room_fee, 2)
+
+    return {
+        "subtotal": subtotal,
+        "discount": discount,
+        "room_fee": room_fee,
+        "total": total,
+    }
+
+
+def budget_balance(budget, total):
+    """Return the budget minus the total, rounded to two decimal places."""
+    return round(budget - total, 2)
 
 
 def budget_balance(budget, total):
     """Return the budget minus the total, rounded to two decimal places."""
     # TODO 2: Return the remaining budget. A negative value means over budget.
-    pass
+    REFRESHMENT_PRICES = {"Basic": 2.00, "Standard": 3.50, "Premium": 5.00}
+ROOM_FEES = {"Campus room": 0.00, "Community room": 40.00}
+
+
+def calculate_event_cost(attendees, package, room):
+    """Return a dictionary with subtotal, discount, room_fee, and total."""
+    unit_price = REFRESHMENT_PRICES[package]
+    room_fee = ROOM_FEES[room]
+
+    subtotal = round(attendees * unit_price, 2)
+    discount = round(subtotal * 0.10, 2) if attendees >= 50 else 0.00
+    total = round(subtotal - discount + room_fee, 2)
+
+    return {
+        "subtotal": subtotal,
+        "discount": discount,
+        "room_fee": room_fee,
+        "total": total,
+    }
+
+
+def budget_balance(budget, total):
+    """Return the budget minus the total, rounded to two decimal places."""
+    return round(budget - total, 2)

@@ -22,11 +22,25 @@ python -m unittest -v test_planner.py
 ```
 
 ## Finish this README before submission
-Replace this section with your app purpose and audience, page descriptions, actual live
-Streamlit URL, how to run the app, supplied/AI-assisted material credits, and known limits.
-Keep an accurate statement that the rates are fictional and the app does not book an
-event, take payment, or save a customer record. AI use is for development; this app
-must NOT require a model API key or an AI subscription to run.
+About This App
+I made this app for my CIS 211 Project #1. It is a simple learning portfolio built with Python and Streamlit so classmates, teachers, or anyone curious can check out what I have been working on.
 
-Only public-safe source belongs here. Put your private report, AI log, screenshots,
-and identification details in Brightspace, not GitHub. Preserve earlier lab repositories.
+## What's on Each Page
+- **Home:** A short intro about me, a list of my main coding skills, and a small profile box.
+- **Coursework:** Two short write-ups about earlier labs I did in CIS 211 and what I learned from them.
+- **Event Planner:** A budget calculator for a fake campus event. You can pick how many people are coming, the food package, the room, and your budget. It shows the math right away and lets you hide or show the bar chart.
+
+## Live App URL
+
+## How to Run It
+1. Install the requirements:
+   ```sh
+   python -m pip install -r requirements.txt
+Start the app:
+
+Bash
+python -m streamlit run app.py
+Run the math tests:
+
+Bash
+python -m unittest -v test_planner.py
